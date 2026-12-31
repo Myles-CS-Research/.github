@@ -1,0 +1,89 @@
+name: Sync public projects
+
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'profile/README.md'
+      - 'profile/README.zh.md'
+      - '.github/workflows/projects.yml'
+      - '.github/scripts/**/*.py'
+      - '.github/scripts/artwork.json'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-projects
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: >-
+      github.ref == 'refs/heads/main' &&
+      github.repository == 'Myles-CS-Research/.github' &&
+      github.repository_owner_id == '376101999'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          ref: main
+      - name: Run all profile tests
+        run: python3 -B -m unittest discover -s .github/scripts -p 'test_*.py'
+      - name: Refresh both profile languages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -B .github/scripts/projects.py
+      - name: Audit the public directory when the 28-day review is due
+        id: inventory
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          if python3 -B .github/scripts/inventory.py; then
+            echo 'checked=true' >> "$GITHUB_OUTPUT"
+          else
+            echo "::warning::Inventory incomplete. The next sync will retry it."
+          fi
+      - name: Publish changes to this profile only
+        env:
+          CHECKED: ${{ steps.inventory.outputs.checked }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          export LC_ALL=C
+          shopt -s nullglob
+          # Never stage an entire directory, manual artwork or a removed SVG.
+          [[ ! -L profile && ! -L profile/art && ! -L profile/art/auto ]] || exit 1
+          files=(profile/README.md profile/README.zh.md)
+          message='Update public project links'
+          if [[ $CHECKED == true && -f .github/project-inventory.json ]]; then
+            files+=(.github/project-inventory.json)
+          fi
+          generated='^profile/art/auto/[a-z][a-z0-9-]{0,45}-(en|zh)(-xs|-m|-tab)?\.svg$'
+          for file in profile/art/auto/*.svg; do
+            [[ $file =~ $generated ]] || continue
+            files+=("$file")
+          done
+          for file in "${files[@]}"; do
+            [[ -f $file && ! -L $file ]] || { echo "Expected a regular file: $file" >&2; exit 1; }
+          done
+          git add -- "${files[@]}"
+          if git diff --cached --quiet -- "${files[@]}"; then
+            exit 0
+          else
+            # Only status 1 indicates a real diff. Abort on a Git error.
+            [[ $? == 1 ]] || exit 1
+          fi
+          if git diff --cached --quiet -- profile/; then
+            message='Verify bilingual directory coverage and illustrations'
+          fi
+          git -c user.name='github-actions[bot]' \
+              -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+              commit --only -m "$message" -- "${files[@]}"
+          # Do not overwrite a simultaneous edit to main.
+          git push origin HEAD:refs/heads/main
