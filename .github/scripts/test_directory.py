@@ -73,6 +73,12 @@ class Directory(unittest.TestCase):
         self.assertEqual(areas.primary("CS", repo(topics=[]), "# An output-sensitive algorithm"), "algorithms")
         self.assertEqual(areas.primary("CS", repo(topics=[]), "", "# 数据结构"), "data-structures")
 
+    def test_project_heading_precedes_a_long_description(self):
+        row = repo(description="The full implementation with results and benchmarks.")
+        self.assertEqual(projects.label(row, "en", "# An adaptive algorithm"), "An adaptive algorithm")
+        self.assertEqual(projects.label(row, "en", "# README"), row["description"])
+        self.assertEqual(projects.label(row, "zh", "# A title\n\n**哪些计算可以跳过？**"), "哪些计算可以跳过？")
+
     def test_real_links_language_cache_and_rename(self):
         self.rows.append(repo())
         first = self.sync()

@@ -2,11 +2,11 @@
 
 <p align="center"><a href="https://github.com/Myles-Li/Myles-Li/blob/main/README.zh.md" title="Myles Li"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/by-zh.svg" height="34" alt="Myles Li 的个人研究"></a><a href="https://github.com/Myles-CS-Research" title="English"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/switch-zh.svg" height="34" alt="English"></a></p>
 
-一个问题能解得多快？又需要多少内存？我想知道，哪些步骤真的省不掉。
+我想找到更快、更省内存的算法。有时候，证明一个问题没法算得更快，比找到算法本身还难。
 
 <!-- directory:areas -->
 <!-- projects:auto:start -->
-<!-- directory:ee4492551f169edfd2e38dcb6047d77c:3d922b4c031cef59f8210437460ec87a -->
+<!-- directory:a0046ee7965de25f671683aab343fc2b:3d922b4c031cef59f8210437460ec87a -->
 
 <picture>
   <source media="(max-width: 368px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/auto/algorithms-zh-xs.svg#night">
@@ -27,4 +27,6 @@
 
 <!-- projects:auto:end -->
 
-> 我和 AI 助手一起做这些项目。每个项目的说明里都写明了证明的核验范围。
+> 我和 AI 助手一起做这些项目。Lean 链接指向证明文件，各项目的说明里写明了哪些结论经过核验。
+
+<p align="center"><a href="https://myles-li.github.io/Myles-Li/atlas.html?lang=zh&amp;topic=cs#projects" title="打开项目星图"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/atlas-zh.svg" height="34" alt="打开项目星图"></a></p>

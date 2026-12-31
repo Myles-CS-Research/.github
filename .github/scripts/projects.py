@@ -167,8 +167,6 @@ def plain(text, lang):
 
 def label(project, lang, readme=None):
     text = " ".join((project.get("description") or "").split())
-    if plain(text, lang):
-        return text
     if lang == "zh" and readme:
         # Prefer a clearly stated question in the introduction. Don't infer one.
         for line in prose(readme).splitlines()[:30]:
@@ -188,6 +186,8 @@ def label(project, lang, readme=None):
             if (4 <= len(title) <= 110 and plain(title, lang)
                     and title.casefold() not in {"readme", "overview", "introduction", "installation", "license"}):
                 return title
+    if plain(text, lang):
+        return text
     name = re.sub(r"[-_]+", " ", project["name"]).strip()
     return name[:1].upper() + name[1:] if name else "Project"
 

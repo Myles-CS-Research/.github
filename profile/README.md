@@ -2,11 +2,11 @@
 
 <p align="center"><a href="https://github.com/Myles-Li" title="Myles Li"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/by-en.svg" height="34" alt="Research by Myles Li"></a><a href="https://github.com/Myles-CS-Research/.github/blob/main/profile/README.zh.md" title="中文"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/switch-en.svg" height="34" alt="中文"></a></p>
 
-Which steps can an algorithm skip? I study how much time and memory it takes to solve a problem and how to prove when we can’t do better.
+I look for algorithms that run faster or use less memory. Sometimes the harder part is proving that no algorithm can do better.
 
 <!-- directory:areas -->
 <!-- projects:auto:start -->
-<!-- directory:ee4492551f169edfd2e38dcb6047d77c:298010f7d398eaa5ad21645c281dbffa -->
+<!-- directory:a0046ee7965de25f671683aab343fc2b:7fd2367a21848725ebd0729bf3e382a7 -->
 
 <picture>
   <source media="(max-width: 368px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/auto/algorithms-en-xs.svg#night">
@@ -19,7 +19,7 @@ Which steps can an algorithm skip? I study how much time and memory it takes to 
   <img width="100%" src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/auto/algorithms-en.svg" alt="Algorithms">
 </picture>
 
-An interval DP solver discovers two Monge regions. The gap determines which rectangular min-plus exponent matches the full table.<br>
+Adaptive Interval Dynamic Programming with Two Monge Regions<br>
 <a href="https://github.com/Myles-CS-Research/adaptive-interval-dp"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-CS-Research/adaptive-interval-dp/blob/main/paper/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-CS-Research/adaptive-interval-dp/blob/main/lean/Check.lean"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 
 Reporting Changed Outputs of Finite-State Scans<br>
@@ -27,4 +27,6 @@ Reporting Changed Outputs of Finite-State Scans<br>
 
 <!-- projects:auto:end -->
 
-> I work with AI assistants on these projects. Each project documents which parts of its proofs have been checked.
+> I work on these projects with AI assistants. Each Lean link opens a proof file. The project notes explain which results Lean has checked.
+
+<p align="center"><a href="https://myles-li.github.io/Myles-Li/atlas.html?topic=cs#projects" title="Open the project atlas"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/atlas-en.svg" height="34" alt="Open the project atlas"></a></p>
