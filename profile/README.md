@@ -6,7 +6,7 @@ Which steps can an algorithm skip? I study how much time and memory it takes to 
 
 <!-- directory:areas -->
 <!-- projects:auto:start -->
-<!-- directory:ab9e7952ae26235d869d2172fae4964b:9e00766380b4ac63c70f23e66a03a504 -->
+<!-- directory:ee4492551f169edfd2e38dcb6047d77c:298010f7d398eaa5ad21645c281dbffa -->
 
 <picture>
   <source media="(max-width: 368px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/auto/algorithms-en-xs.svg#night">
@@ -18,6 +18,9 @@ Which steps can an algorithm skip? I study how much time and memory it takes to 
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/auto/algorithms-en.svg#night">
   <img width="100%" src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/auto/algorithms-en.svg" alt="Algorithms">
 </picture>
+
+An interval DP solver discovers two Monge regions. The gap determines which rectangular min-plus exponent matches the full table.<br>
+<a href="https://github.com/Myles-CS-Research/adaptive-interval-dp"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-CS-Research/adaptive-interval-dp/blob/main/paper/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-CS-Research/adaptive-interval-dp/blob/main/lean/Check.lean"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 
 Reporting Changed Outputs of Finite-State Scans<br>
 <a href="https://github.com/Myles-CS-Research/output-sensitive-transducers"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-CS-Research/output-sensitive-transducers/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-CS-Research/output-sensitive-transducers/blob/main/lean/Accept.lean"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
