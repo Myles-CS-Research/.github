@@ -6,7 +6,7 @@ I look for algorithms that run faster or use less memory. Sometimes the harder p
 
 <!-- directory:areas -->
 <!-- projects:auto:start -->
-<!-- directory:67389ac75b79f4b4353c99a893bcf313:5d5075e0f56697ae4653b094bb33917e -->
+<!-- directory:6612f329dec98c4e32c74b9ce63af3d8:de6e941f46c18abf90053ff561a059bf -->
 
 <picture>
   <source media="(max-width: 368px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/auto/algorithms-en-xs.svg#night">
@@ -19,14 +19,17 @@ I look for algorithms that run faster or use less memory. Sometimes the harder p
   <img width="100%" src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/auto/algorithms-en.svg" alt="Algorithms">
 </picture>
 
+From Listing to Enumeration with Near-Linear Depth Overhead<br>
+<a href="https://github.com/Myles-CS-Research/listing-to-enumeration"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-CS-Research/listing-to-enumeration/blob/main/paper/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-CS-Research/listing-to-enumeration/blob/main/lean/Listing/Main.lean"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
+
 How Many Global Orders Suffice for Prefix Sharing?<br>
 <a href="https://github.com/Myles-CS-Research/prefix-order-menus"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-CS-Research/prefix-order-menus/blob/main/paper/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-CS-Research/prefix-order-menus/blob/main/PrefixOrders.lean"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 
+<details>
+<summary>Show 8 more</summary>
+
 Fixed centers for random-order k-server<br>
 <a href="https://github.com/Myles-CS-Research/random-order-k-server"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-CS-Research/random-order-k-server/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-CS-Research/random-order-k-server/blob/main/lean/ROKS/Main.lean"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
-
-<details>
-<summary>Show 7 more</summary>
 
 Removing Three Colors in Two Rounds<br>
 <a href="https://github.com/Myles-CS-Research/two-round-color-reduction"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-CS-Research/two-round-color-reduction/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-CS-Research/two-round-color-reduction/blob/main/lean/TRColor/Main.lean"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
