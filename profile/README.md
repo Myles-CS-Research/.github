@@ -6,7 +6,7 @@ I look for algorithms that run faster or use less memory. Sometimes the harder p
 
 <!-- directory:areas -->
 <!-- projects:auto:start -->
-<!-- directory:bc742b2764fd4d4e2d28557488543e87:8da77480cc9dbaccb1dfb922322aac7b -->
+<!-- directory:6c440137fa1fee45c74b87e5483eb3e8:109495903040a3eb5979a67360cecaef -->
 
 <picture>
   <source media="(max-width: 368px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/auto/algorithms-en-xs.svg#night">
@@ -19,14 +19,17 @@ I look for algorithms that run faster or use less memory. Sometimes the harder p
   <img width="100%" src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/auto/algorithms-en.svg" alt="Algorithms">
 </picture>
 
+Range mode and least eligible frequency<br>
+<a href="https://github.com/Myles-CS-Research/range-mode-equivalence"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-CS-Research/range-mode-equivalence/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-CS-Research/range-mode-equivalence/blob/main/proof/Main.lean"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
+
 The exact randomized ratio for two-file compaction<br>
 <a href="https://github.com/Myles-CS-Research/randomized-file-compaction"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-CS-Research/randomized-file-compaction/blob/main/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-CS-Research/randomized-file-compaction/blob/main/lean/Main.lean"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 
+<details>
+<summary>Show 16 more</summary>
+
 Binary word reconstruction with logarithmically many subword counts<br>
 <a href="https://github.com/Myles-CS-Research/subword-query-reconstruction"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-CS-Research/subword-query-reconstruction/blob/main/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-CS-Research/subword-query-reconstruction/blob/main/lean/Acceptance.lean"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
-
-<details>
-<summary>Show 15 more</summary>
 
 Uniform Reservoirs for Distinct Star-Join Answers<br>
 <a href="https://github.com/Myles-CS-Research/distinct-star-sampling"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-CS-Research/distinct-star-sampling/blob/main/paper/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-CS-Research/distinct-star-sampling/blob/main/lean/Verify.lean"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
