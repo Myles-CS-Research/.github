@@ -6,7 +6,7 @@
 
 <!-- directory:areas -->
 <!-- projects:auto:start -->
-<!-- directory:6106f0a4d1367abc365fedb5587bc3b6:2616fb9cf201ae250a521755639942ab -->
+<!-- directory:a6fd8d3c7dfbc5fb8c8f5bbb1c40a7ff:b4db5a955f1d58135109bb2648482f0a -->
 
 <picture>
   <source media="(max-width: 368px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/auto/algorithms-zh-xs.svg#night">
@@ -19,14 +19,22 @@
   <img width="100%" src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/auto/algorithms-zh.svg" alt="算法与复杂性">
 </picture>
 
+圆周回放只存两份快照<br>
+<a href="https://github.com/Myles-CS-Research/two-checkpoint-replay/blob/main/README.zh.md"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-CS-Research/two-checkpoint-replay/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-CS-Research/two-checkpoint-replay/blob/main/lean/TCR/Answer.lean"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
+
 并行短路求值要等几轮？<br>
 <a href="https://github.com/Myles-CS-Research/batched-short-circuit/blob/main/README.zh.md"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-CS-Research/batched-short-circuit/blob/main/paper/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-CS-Research/batched-short-circuit/blob/main/lean/Acceptance.lean"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
+
+<details>
+<summary>展开其余 2 项</summary>
 
 要把一排相邻的小段合并，程序能自己判断哪些切分不用试吗？<br>
 <a href="https://github.com/Myles-CS-Research/adaptive-interval-dp/blob/main/README.zh.md"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-CS-Research/adaptive-interval-dp/blob/main/paper/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-CS-Research/adaptive-interval-dp/blob/main/lean/Check.lean"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 
 改一行后，只报告真正改变的输出<br>
 <a href="https://github.com/Myles-CS-Research/output-sensitive-transducers/blob/main/README.zh.md"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-CS-Research/output-sensitive-transducers/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-CS-Research/output-sensitive-transducers/blob/main/lean/Accept.lean"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
+
+</details>
 
 <!-- projects:auto:end -->
 
