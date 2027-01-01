@@ -6,7 +6,7 @@ I look for algorithms that run faster or use less memory. Sometimes the harder p
 
 <!-- directory:areas -->
 <!-- projects:auto:start -->
-<!-- directory:9da2b53969814e024fed17e637443c9e:749b360059127fcfb5748d1156a9ccfc -->
+<!-- directory:6106f0a4d1367abc365fedb5587bc3b6:749b360059127fcfb5748d1156a9ccfc -->
 
 <picture>
   <source media="(max-width: 368px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/auto/algorithms-en-xs.svg#night">

@@ -6,7 +6,7 @@
 
 <!-- directory:areas -->
 <!-- projects:auto:start -->
-<!-- directory:9da2b53969814e024fed17e637443c9e:2616fb9cf201ae250a521755639942ab -->
+<!-- directory:6106f0a4d1367abc365fedb5587bc3b6:2616fb9cf201ae250a521755639942ab -->
 
 <picture>
   <source media="(max-width: 368px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/auto/algorithms-zh-xs.svg#night">
