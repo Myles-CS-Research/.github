@@ -6,7 +6,7 @@ I look for algorithms that run faster or use less memory. Sometimes the harder p
 
 <!-- directory:areas -->
 <!-- projects:auto:start -->
-<!-- directory:03df66fc90c4edb73640fe97c02553d7:4417f60b1c035049d2bdf404c1b06846 -->
+<!-- directory:bda13937ad49c21533550167626e7995:067a73e4af10dd4b22915288ca9a52d3 -->
 
 <picture>
   <source media="(max-width: 368px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/auto/algorithms-en-xs.svg#night">
@@ -28,8 +28,8 @@ Finding every best starting position for the bijective BWT<br>
 <details>
 <summary>Show 29 more</summary>
 
-Sharp Prophet Inequalities for a Fixed Cancellation Fee<br>
-<a href="https://github.com/Myles-CS-Research/fixed-fee-prophet"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-CS-Research/fixed-fee-prophet/blob/main/paper/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-CS-Research/fixed-fee-prophet/blob/main/lean/FixedFee.lean"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
+Sharp Prophet Inequalities for Affine Cancellation Costs<br>
+<a href="https://github.com/Myles-CS-Research/fixed-fee-prophet"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-CS-Research/fixed-fee-prophet/blob/main/affine-cost/paper/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-CS-Research/fixed-fee-prophet/blob/main/affine-cost/lean/AffineFee.lean"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 
 Sorting intervals with unequal query costs<br>
 <a href="https://github.com/Myles-CS-Research/weighted-interval-queries"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-CS-Research/weighted-interval-queries/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-CS-Research/weighted-interval-queries/blob/main/proof/PaidSort.lean"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
