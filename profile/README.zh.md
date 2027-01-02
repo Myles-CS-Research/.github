@@ -6,7 +6,7 @@
 
 <!-- directory:areas -->
 <!-- projects:auto:start -->
-<!-- directory:1d8d2571cce0a9b335c09a65d3d73048:d23166f680867b5ef050bbf91ad7af35 -->
+<!-- directory:1b7b9d70c5cc522e0a096e982a1e580c:b80d98387f7d636a9c589b41a0170caf -->
 
 <picture>
   <source media="(max-width: 368px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/auto/algorithms-zh-xs.svg#night">
@@ -19,14 +19,17 @@
   <img width="100%" src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/auto/algorithms-zh.svg" alt="算法与复杂性">
 </picture>
 
+赛程不断新增，怎样让旧比赛尽量少改期？<br>
+<a href="https://github.com/Myles-CS-Research/incremental-forest-edge-coloring/blob/main/README.zh.md"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-CS-Research/incremental-forest-edge-coloring/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-CS-Research/incremental-forest-edge-coloring/blob/main/formal/Acceptance.lean"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
+
 单遍严格均匀去重抽样<br>
 <a href="https://github.com/Myles-CS-Research/exact-distinct-sampling/blob/main/README.zh.md"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-CS-Research/exact-distinct-sampling/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-CS-Research/exact-distinct-sampling/blob/main/lean/Acceptance.lean"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 
+<details>
+<summary>展开其余 23 项</summary>
+
 确定性有向图全局最小割<br>
 <a href="https://github.com/Myles-CS-Research/directed-cut-queries/blob/main/README.zh.md"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-CS-Research/directed-cut-queries/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-CS-Research/directed-cut-queries/blob/main/lean/FastCut.lean"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
-
-<details>
-<summary>展开其余 22 项</summary>
 
 自动合成支持整段加法的线段树<br>
 <a href="https://github.com/Myles-CS-Research/lazy-segment-synthesis/blob/main/README.zh.md"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-CS-Research/lazy-segment-synthesis/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-CS-Research/lazy-segment-synthesis/blob/main/lean/Acceptance.lean"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>

@@ -6,7 +6,7 @@ I look for algorithms that run faster or use less memory. Sometimes the harder p
 
 <!-- directory:areas -->
 <!-- projects:auto:start -->
-<!-- directory:1d8d2571cce0a9b335c09a65d3d73048:26e9c7619d2467e3d171be08e80d905c -->
+<!-- directory:1b7b9d70c5cc522e0a096e982a1e580c:aa306d9528f458c0d9043f3a4726f88f -->
 
 <picture>
   <source media="(max-width: 368px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/auto/algorithms-en-xs.svg#night">
@@ -19,14 +19,17 @@ I look for algorithms that run faster or use less memory. Sometimes the harder p
   <img width="100%" src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/auto/algorithms-en.svg" alt="Algorithms">
 </picture>
 
+Optimal deterministic recourse for incremental edge coloring of forests<br>
+<a href="https://github.com/Myles-CS-Research/incremental-forest-edge-coloring"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-CS-Research/incremental-forest-edge-coloring/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-CS-Research/incremental-forest-edge-coloring/blob/main/formal/Acceptance.lean"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
+
 Exact distinct sampling in one pass<br>
 <a href="https://github.com/Myles-CS-Research/exact-distinct-sampling"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-CS-Research/exact-distinct-sampling/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-CS-Research/exact-distinct-sampling/blob/main/lean/Acceptance.lean"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 
+<details>
+<summary>Show 23 more</summary>
+
 Deterministic directed global minimum cut<br>
 <a href="https://github.com/Myles-CS-Research/directed-cut-queries"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-CS-Research/directed-cut-queries/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-CS-Research/directed-cut-queries/blob/main/lean/FastCut.lean"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
-
-<details>
-<summary>Show 22 more</summary>
 
 Lazy Segment Synthesis<br>
 <a href="https://github.com/Myles-CS-Research/lazy-segment-synthesis"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-CS-Research/lazy-segment-synthesis/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-CS-Research/lazy-segment-synthesis/blob/main/lean/Acceptance.lean"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
