@@ -6,7 +6,7 @@
 
 <!-- directory:areas -->
 <!-- projects:auto:start -->
-<!-- directory:91d29a86883855627c6c8a82c96b1a0a:0569843afa473ba46810ee652d90c48e -->
+<!-- directory:37661a04d6b8e7105020381d03e645b1:67e3f95310201e71a32f1579fb8b153f -->
 
 <picture>
   <source media="(max-width: 368px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/auto/algorithms-zh-xs.svg#night">
@@ -19,14 +19,17 @@
   <img width="100%" src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/auto/algorithms-zh.svg" alt="算法与复杂性">
 </picture>
 
+每次改选都付固定费用，最少能保住多少收益？<br>
+<a href="https://github.com/Myles-CS-Research/fixed-fee-prophet/blob/main/README.zh.md"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-CS-Research/fixed-fee-prophet/blob/main/paper/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-CS-Research/fixed-fee-prophet/blob/main/lean/FixedFee.lean"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
+
 查询费各不相同的区间排序<br>
 <a href="https://github.com/Myles-CS-Research/weighted-interval-queries/blob/main/README.zh.md"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-CS-Research/weighted-interval-queries/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-CS-Research/weighted-interval-queries/blob/main/proof/PaidSort.lean"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 
+<details>
+<summary>展开其余 27 项</summary>
+
 有限类别的限时排程<br>
 <a href="https://github.com/Myles-CS-Research/finite-type-deadline-scheduling/blob/main/README.zh.md"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-CS-Research/finite-type-deadline-scheduling/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-CS-Research/finite-type-deadline-scheduling/blob/main/lean/Deadline.lean"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
-
-<details>
-<summary>展开其余 26 项</summary>
 
 分层分页的加法界<br>
 <a href="https://github.com/Myles-CS-Research/page-laminar-paging/blob/main/README.zh.md"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-CS-Research/page-laminar-paging/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-CS-Research/page-laminar-paging/blob/main/lean/PLP/Main.lean"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
