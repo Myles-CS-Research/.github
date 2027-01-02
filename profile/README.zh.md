@@ -6,7 +6,7 @@
 
 <!-- directory:areas -->
 <!-- projects:auto:start -->
-<!-- directory:bda13937ad49c21533550167626e7995:cfff3a5012bbbf07cbce9b649931108a -->
+<!-- directory:1be75bb5a933f49c8323c1ed09e54714:5f512ee8eb7f073f7efcd83dddbc2cfe -->
 
 <picture>
   <source media="(max-width: 368px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/auto/algorithms-zh-xs.svg#night">
@@ -19,14 +19,17 @@
   <img width="100%" src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/auto/algorithms-zh.svg" alt="算法与复杂性">
 </picture>
 
+看完第一批回答再追问，重建隐藏图能省下多少次提问？<br>
+<a href="https://github.com/Myles-CS-Research/adaptive-mis-reconstruction/blob/main/README.zh.md"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-CS-Research/adaptive-mis-reconstruction/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-CS-Research/adaptive-mis-reconstruction/blob/main/lean/Verified.lean"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
+
 正则语言滑动窗口测试的空间界<br>
 <a href="https://github.com/Myles-CS-Research/sliding-window-regular-testing/blob/main/README.zh.md"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-CS-Research/sliding-window-regular-testing/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-CS-Research/sliding-window-regular-testing/blob/main/formal/Answer.lean"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 
+<details>
+<summary>展开其余 30 项</summary>
+
 找出使 BBWT 游程数最少的全部循环起点<br>
 <a href="https://github.com/Myles-CS-Research/optimal-bbwt-rotation/blob/main/README.zh.md"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-CS-Research/optimal-bbwt-rotation/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-CS-Research/optimal-bbwt-rotation/blob/main/formal/Acceptance.lean"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
-
-<details>
-<summary>展开其余 29 项</summary>
 
 混合改选费下的先知不等式锐界<br>
 <a href="https://github.com/Myles-CS-Research/fixed-fee-prophet/blob/main/README.zh.md"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-CS-Research/fixed-fee-prophet/blob/main/affine-cost/paper/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-CS-Research/fixed-fee-prophet/blob/main/affine-cost/lean/AffineFee.lean"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
