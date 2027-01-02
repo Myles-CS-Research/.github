@@ -6,7 +6,7 @@ I look for algorithms that run faster or use less memory. Sometimes the harder p
 
 <!-- directory:areas -->
 <!-- projects:auto:start -->
-<!-- directory:37661a04d6b8e7105020381d03e645b1:c5712521b8277408939869fe318575f6 -->
+<!-- directory:fc8c59e230244bf711b481bf01a1a8f9:5fe2c0f0de7790a4a557a34c9bfa7b73 -->
 
 <picture>
   <source media="(max-width: 368px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/auto/algorithms-en-xs.svg#night">
@@ -19,14 +19,17 @@ I look for algorithms that run faster or use less memory. Sometimes the harder p
   <img width="100%" src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/auto/algorithms-en.svg" alt="Algorithms">
 </picture>
 
+Finding every best starting position for the bijective BWT<br>
+<a href="https://github.com/Myles-CS-Research/optimal-bbwt-rotation"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-CS-Research/optimal-bbwt-rotation/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-CS-Research/optimal-bbwt-rotation/blob/main/formal/Acceptance.lean"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
+
 Sharp Prophet Inequalities for a Fixed Cancellation Fee<br>
 <a href="https://github.com/Myles-CS-Research/fixed-fee-prophet"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-CS-Research/fixed-fee-prophet/blob/main/paper/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-CS-Research/fixed-fee-prophet/blob/main/lean/FixedFee.lean"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 
+<details>
+<summary>Show 28 more</summary>
+
 Sorting intervals with unequal query costs<br>
 <a href="https://github.com/Myles-CS-Research/weighted-interval-queries"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-CS-Research/weighted-interval-queries/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-CS-Research/weighted-interval-queries/blob/main/proof/PaidSort.lean"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
-
-<details>
-<summary>Show 27 more</summary>
 
 Finite-Type Deadline Scheduling<br>
 <a href="https://github.com/Myles-CS-Research/finite-type-deadline-scheduling"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-CS-Research/finite-type-deadline-scheduling/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-CS-Research/finite-type-deadline-scheduling/blob/main/lean/Deadline.lean"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
