@@ -6,7 +6,7 @@ I look for algorithms that run faster or use less memory. Sometimes the harder p
 
 <!-- directory:areas -->
 <!-- projects:auto:start -->
-<!-- directory:fc8c59e230244bf711b481bf01a1a8f9:5fe2c0f0de7790a4a557a34c9bfa7b73 -->
+<!-- directory:03df66fc90c4edb73640fe97c02553d7:4417f60b1c035049d2bdf404c1b06846 -->
 
 <picture>
   <source media="(max-width: 368px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/auto/algorithms-en-xs.svg#night">
@@ -19,14 +19,17 @@ I look for algorithms that run faster or use less memory. Sometimes the harder p
   <img width="100%" src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/auto/algorithms-en.svg" alt="Algorithms">
 </picture>
 
+Space Bounds for Testing Regular Languages in Sliding Windows<br>
+<a href="https://github.com/Myles-CS-Research/sliding-window-regular-testing"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-CS-Research/sliding-window-regular-testing/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-CS-Research/sliding-window-regular-testing/blob/main/formal/Answer.lean"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
+
 Finding every best starting position for the bijective BWT<br>
 <a href="https://github.com/Myles-CS-Research/optimal-bbwt-rotation"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-CS-Research/optimal-bbwt-rotation/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-CS-Research/optimal-bbwt-rotation/blob/main/formal/Acceptance.lean"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 
+<details>
+<summary>Show 29 more</summary>
+
 Sharp Prophet Inequalities for a Fixed Cancellation Fee<br>
 <a href="https://github.com/Myles-CS-Research/fixed-fee-prophet"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-CS-Research/fixed-fee-prophet/blob/main/paper/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-CS-Research/fixed-fee-prophet/blob/main/lean/FixedFee.lean"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
-
-<details>
-<summary>Show 28 more</summary>
 
 Sorting intervals with unequal query costs<br>
 <a href="https://github.com/Myles-CS-Research/weighted-interval-queries"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-CS-Research/weighted-interval-queries/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-CS-Research/weighted-interval-queries/blob/main/proof/PaidSort.lean"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
