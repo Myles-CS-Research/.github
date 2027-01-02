@@ -6,7 +6,7 @@
 
 <!-- directory:areas -->
 <!-- projects:auto:start -->
-<!-- directory:eed1de9a3508a66e546902ebfb9afd12:f614cc646bc9c1dc2c18a34d26f55c02 -->
+<!-- directory:68ef2a79736c596a051d9cd6b429a426:8e0b65dc65204af5683970ad4d7dd81a -->
 
 <picture>
   <source media="(max-width: 368px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/auto/algorithms-zh-xs.svg#night">
@@ -19,14 +19,17 @@
   <img width="100%" src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/auto/algorithms-zh.svg" alt="算法与复杂性">
 </picture>
 
+查询费各不相同的区间排序<br>
+<a href="https://github.com/Myles-CS-Research/weighted-interval-queries/blob/main/README.zh.md"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-CS-Research/weighted-interval-queries/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-CS-Research/weighted-interval-queries/blob/main/proof/PaidSort.lean"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
+
 有限类别的限时排程<br>
 <a href="https://github.com/Myles-CS-Research/finite-type-deadline-scheduling/blob/main/README.zh.md"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-CS-Research/finite-type-deadline-scheduling/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-CS-Research/finite-type-deadline-scheduling/blob/main/lean/Deadline.lean"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 
+<details>
+<summary>展开其余 26 项</summary>
+
 分层分页的加法界<br>
 <a href="https://github.com/Myles-CS-Research/page-laminar-paging/blob/main/README.zh.md"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-CS-Research/page-laminar-paging/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-CS-Research/page-laminar-paging/blob/main/lean/PLP/Main.lean"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
-
-<details>
-<summary>展开其余 25 项</summary>
 
 赛程不断新增，怎样让旧比赛尽量少改期？<br>
 <a href="https://github.com/Myles-CS-Research/incremental-forest-edge-coloring/blob/main/README.zh.md"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-CS-Research/incremental-forest-edge-coloring/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-CS-Research/incremental-forest-edge-coloring/blob/main/formal/Acceptance.lean"><img src="https://raw.githubusercontent.com/Myles-CS-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
